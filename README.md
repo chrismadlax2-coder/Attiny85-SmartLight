@@ -35,7 +35,7 @@
 
 - **正式版原始碼**：[firmware/ws2812_itten_controller/ws2812_itten_controller.ino](./firmware/ws2812_itten_controller/ws2812_itten_controller.ino)
 - **正式版 HEX**：[firmware/release/ws2812_itten_controller.ino.hex](./firmware/release/ws2812_itten_controller.ino.hex)
-- **USBtinyISP 一鍵燒錄腳本**：[firmware/release/flash_usbtiny.ps1](./firmware/release/flash_usbtiny.ps1)
+- **USBtinyISP 一鍵燒錄腳本**：[firmware/release/flash_usbtiny.bat](./firmware/release/flash_usbtiny.bat)（Windows 可直接點兩下）｜ [firmware/release/flash_usbtiny.ps1](./firmware/release/flash_usbtiny.ps1)
 - **目標環境**：`ATTinyCore:avr:attinyx5:chip=85,clock=8internal`（ATtiny85 內部 8 MHz，Flash `4972 B` / 60%，SRAM `79 B` / 15%）
 
 ### 按鍵操作（`SW1` / `PB3`）
@@ -49,10 +49,12 @@
 - **EEPROM 斷電記憶**：最後模式與亮度於停止操作 2 秒後自動以 `EEPROM.update()` 寫入，重新上電自動還原。
 
 ### 新晶片一鍵燒錄（USBtinyISP）
+Windows 可直接在檔案總管點兩下 `firmware\release\flash_usbtiny.bat`，或在終端機執行：
 ```powershell
 cd firmware\release
-.\flash_usbtiny.ps1
+.\flash_usbtiny.bat
 ```
+*(若使用 PowerShell 腳本且系統預設停用 `.ps1` 執行，可改執行 `powershell -ExecutionPolicy Bypass -File .\flash_usbtiny.ps1`)*
 
 ---
 
