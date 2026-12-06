@@ -1,0 +1,25 @@
+# KiCad temporary, lock, backup & local state files
+*.lck
+*.kicad_prl
+*.bak
+*.bck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*-backups/
+.history/
+fp-info-cache
+
+# Python cache
+__pycache__/
+*.pyc
+.venv/
+
+# Firmware intermediate build artifacts (keep official release .hex)
+firmware/release/*.elf
+firmware/release/*.lst
+firmware/release/*.eep
+firmware/release/*.bin
+
+# OS files
+.DS_Store
+Thumbs.db
